@@ -28,7 +28,7 @@ author:
   # Academic websites
   academia         :
   arxiv            :
-  googlescholar    : 
+  googlescholar    : "https://scholar.google.com/citations?user=6ggODPkAAAAJ"
   inspire-hep      :
   impactstory      :
   orcid            :
@@ -147,7 +147,7 @@ social:
   links                  :
     - "https://jsltopology.github.io"
     - "https://github.com/JSLTopology"
-    - "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+    - "https://scholar.google.com/citations?user=6ggODPkAAAAJ"
 
 # Analytics
 analytics:
