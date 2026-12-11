@@ -29,9 +29,10 @@ jobs:
         shell: bash
         run: |
           test -s cv/Juseop_Lee_CV.pdf
-          mkdir -p files
+          mkdir -p files/cv
           cp cv/Juseop_Lee_CV.pdf files/Juseop_Lee_CV.pdf
-          git add files/Juseop_Lee_CV.pdf
+          cp cv/Juseop_Lee_CV.pdf files/cv/Juseop_Lee_CV.pdf
+          git add files/Juseop_Lee_CV.pdf files/cv/Juseop_Lee_CV.pdf
           if git diff --cached --quiet; then
             echo "CV PDF is already up to date."
             exit 0
