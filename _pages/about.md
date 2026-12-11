@@ -38,7 +38,7 @@ I am interested in how handle decompositions and surgery descriptions extend fro
 
 ## Papers and Preprints
 
-{% include paper-list.html limit=2 %}
+{% include paper-list.html limit=3 %}
 
 <p class="section-more"><a href="{{ '/publications/' | relative_url }}">All papers and preprints</a></p>
 

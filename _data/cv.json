@@ -38,6 +38,13 @@
   "references": [],
   "publications": [
     {
+      "name": "A Kirby Calculus for Cyclic 3-Orbifolds with Link Singular Set",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2026-12-10",
+      "website": "https://arxiv.org/abs/2612.16314",
+      "summary": "Single-author preprint."
+    },
+    {
       "name": "Orbifold Morse Handles II. Boundary Regions, Gluing Maps, and Surgery Cobordisms",
       "publisher": "arXiv preprint",
       "releaseDate": "2026-11-17",
